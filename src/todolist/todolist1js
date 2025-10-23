@@ -1,0 +1,91 @@
+import styled from "styled-components";
+import nftImage from "../assets/todolist.jpeg";
+
+export const MainWrapper = styled.div`
+  background: url(${nftImage});
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  height: 100vh;
+  h1 {
+    font-size: 70px;
+    background: linear-gradient(
+      120deg,
+      rgba(255, 255, 255, 0.8),
+      rgba(173, 216, 230, 0.6)
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 10px rgba(255, 255, 250, 0.7);
+  }
+`;
+
+export const Wrapper = styled.div`
+  padding: 20px 20px;
+  min-width: 400px;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+
+  background: rgba(255, 255, 255, 0.1); /* yarim shaffof oq */
+  backdrop-filter: blur(15px); /* blur effekti — shisha ko‘rinish beradi */
+  -webkit-backdrop-filter: blur(15px); /* Safari uchun */
+  border: 1px solid rgba(255, 255, 255, 0.2); /* chiroyli chegarasi */
+  border-radius: 15px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+`;
+
+export const InputWrapper = styled.div`
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  input {
+    width: 70%;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    margin-right: 10px;
+  }
+  button {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px);
+    transition: 0.3s;
+    &:hover {
+      background: rgba(255, 255, 255, 0.4);
+    }
+  }
+`;
+
+export const ListWrapper = styled.div`
+  display: flex;
+  ul {
+    max-height: 300px;
+    overflow-y: auto;
+    margin-top: 20px;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    margin-bottom: 8px;
+    padding: 10px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+  }
+`;
